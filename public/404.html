@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237c3aed'/%3E%3Cpath d='M9 24V10a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1v3h4a1 1 0 0 1 1 1v10H9zm3-11v2h2v-2h-2zm0 4v2h2v-2h-2zm5 0v2h2v-2h-2z' fill='%23ffffff'/%3E%3C/svg%3E"
+    />
+    <title>Page Not Found — FileSure Company Search</title>
+    <script>
+      (function () {
+        var theme = 'light';
+        try {
+          var saved = window.localStorage.getItem('filesure-theme');
+          if (saved === 'dark' || saved === 'light') {
+            theme = saved;
+          }
+        } catch (e) {}
+        var root = document.documentElement;
+        root.classList.toggle('dark', theme === 'dark');
+        root.dataset.theme = theme;
+        root.style.colorScheme = theme;
+      })();
+    </script>
+    <style>
+      :root {
+        color-scheme: light;
+        --canvas: #f8fafc;
+        --surface: #ffffff;
+        --surface-muted: #f5f3ff;
+        --line: #e2e8f0;
+        --ink: #0f172a;
+        --ink-muted: #475569;
+        --accent: #7c3aed;
+        --accent-hover: #6d28d9;
+        --accent-ink: #ffffff;
+        --focus: #7c3aed;
+      }
+
+      :root.dark {
+        color-scheme: dark;
+        --canvas: #0b1120;
+        --surface: #131c31;
+        --surface-muted: #251b47;
+        --line: #26334a;
+        --ink: #f1f5f9;
+        --ink-muted: #a8b6cc;
+        --accent: #a78bfa;
+        --accent-hover: #c4b5fd;
+        --accent-ink: #0f172a;
+        --focus: #a78bfa;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        font-family:
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          'Helvetica Neue',
+          Arial,
+          sans-serif;
+        background-color: var(--canvas);
+        color: var(--ink);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem 1rem;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 28rem;
+        background-color: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 0.75rem;
+        padding: 2rem 1.5rem;
+        text-align: center;
+      }
+
+      .badge {
+        width: 2.75rem;
+        height: 2.75rem;
+        margin: 0 auto 1rem;
+        border-radius: 0.625rem;
+        background-color: var(--surface-muted);
+        color: var(--ink-muted);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .code {
+        margin: 0 0 0.25rem;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--ink-muted);
+        font-variant-numeric: tabular-nums;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 1.375rem;
+        line-height: 1.3;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      p.desc {
+        margin: 0.75rem 0 1.5rem;
+        font-size: 0.9375rem;
+        line-height: 1.55;
+        color: var(--ink-muted);
+      }
+
+      a.btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.625rem 1rem;
+        border-radius: 0.5rem;
+        background-color: var(--accent);
+        color: var(--accent-ink);
+        font-size: 0.875rem;
+        font-weight: 500;
+        text-decoration: none;
+        transition: background-color 150ms ease;
+      }
+
+      a.btn:hover {
+        background-color: var(--accent-hover);
+      }
+
+      a.btn:focus-visible {
+        outline: 2px solid var(--focus);
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <div class="badge" aria-hidden="true">
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </div>
+        <p class="code">404</p>
+        <h1>Page not found</h1>
+        <p class="desc">
+          The page you are looking for does not exist or may have been moved.
+        </p>
+        <a class="btn" href="./">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="19" y1="12" x2="5" y2="12" />
+            <polyline points="12 19 5 12 12 5" />
+          </svg>
+          Back to Company Search
+        </a>
+      </div>
+    </main>
+  </body>
+</html>
