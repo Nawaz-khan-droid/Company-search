@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: var(--fs-canvas);
+  --color-surface: var(--fs-surface);
+  --color-surface-muted: var(--fs-surface-muted);
+  --color-surface-subtle: var(--fs-surface-subtle);
+  --color-line: var(--fs-line);
+  --color-line-strong: var(--fs-line-strong);
+  --color-line-hover: var(--fs-line-hover);
+  --color-ink: var(--fs-ink);
+  --color-ink-secondary: var(--fs-ink-secondary);
+  --color-ink-muted: var(--fs-ink-muted);
+  --color-ink-subtle: var(--fs-ink-subtle);
+
+  --color-accent: var(--fs-accent);
+  --color-accent-hover: var(--fs-accent-hover);
+  --color-accent-ink: var(--fs-accent-ink);
+  --color-accent-soft: var(--fs-accent-soft);
+  --color-accent-soft-border: var(--fs-accent-soft-border);
+  --color-accent-text: var(--fs-accent-text);
+  --color-brand: var(--fs-brand);
+
+  --color-focus: var(--fs-focus);
+  --color-focus-ring: var(--fs-focus-ring);
+
+  --color-active-bg: var(--fs-active-bg);
+  --color-active-border: var(--fs-active-border);
+  --color-active-text: var(--fs-active-text);
+  --color-active-dot: var(--fs-active-dot);
+
+  --color-strike-bg: var(--fs-strike-bg);
+  --color-strike-border: var(--fs-strike-border);
+  --color-strike-text: var(--fs-strike-text);
+  --color-strike-dot: var(--fs-strike-dot);
+
+  --color-amalgamated-bg: var(--fs-amalgamated-bg);
+  --color-amalgamated-border: var(--fs-amalgamated-border);
+  --color-amalgamated-text: var(--fs-amalgamated-text);
+  --color-amalgamated-dot: var(--fs-amalgamated-dot);
+
+  --color-warn-bg: var(--fs-warn-bg);
+  --color-warn-border: var(--fs-warn-border);
+  --color-warn-text: var(--fs-warn-text);
+  --color-warn-dot: var(--fs-warn-dot);
+
+  --color-match-bg: var(--fs-match-bg);
+  --color-match-border: var(--fs-match-border);
+  --color-match-text: var(--fs-match-text);
+
+  --color-danger-bg: var(--fs-danger-bg);
+  --color-danger-border: var(--fs-danger-border);
+  --color-danger-text: var(--fs-danger-text);
+  --color-danger-hover: var(--fs-danger-hover);
+}
+
+:root {
+  color-scheme: light;
+
+  --fs-canvas: #f8fafc;
+  --fs-surface: #ffffff;
+  --fs-surface-muted: #f1f5f9;
+  --fs-surface-subtle: #f8fafc;
+  --fs-line: #e2e8f0;
+  --fs-line-strong: #cbd5e1;
+  --fs-line-hover: #94a3b8;
+  --fs-ink: #0f172a;
+  --fs-ink-secondary: #334155;
+  --fs-ink-muted: #475569;
+  --fs-ink-subtle: #5b6b80;
+
+  /* FileSure Royal Purple — WCAG AA compliant pairs. */
+  --fs-brand: #8b3dff;
+  --fs-accent: #7c3aed;
+  --fs-accent-hover: #6d28d9;
+  --fs-accent-ink: #ffffff;
+  --fs-accent-soft: #f5f3ff;
+  --fs-accent-soft-border: #ddd6fe;
+  --fs-accent-text: #6d28d9;
+
+  --fs-focus: #7c3aed;
+  --fs-focus-ring: rgba(124, 58, 237, 0.2);
+
+  --fs-active-bg: #ecfdf5;
+  --fs-active-border: #a7f3d0;
+  --fs-active-text: #065f46;
+  --fs-active-dot: #059669;
+
+  --fs-strike-bg: #fff1f2;
+  --fs-strike-border: #fecdd3;
+  --fs-strike-text: #9f1239;
+  --fs-strike-dot: #e11d48;
+
+  --fs-amalgamated-bg: #f0f9ff;
+  --fs-amalgamated-border: #bae6fd;
+  --fs-amalgamated-text: #075985;
+  --fs-amalgamated-dot: #0284c7;
+
+  --fs-warn-bg: #fffbeb;
+  --fs-warn-border: #fde68a;
+  --fs-warn-text: #78350f;
+  --fs-warn-dot: #d97706;
+
+  --fs-match-bg: #f5f3ff;
+  --fs-match-border: #ddd6fe;
+  --fs-match-text: #5b21b6;
+
+  --fs-danger-bg: #fff1f2;
+  --fs-danger-border: #fecdd3;
+  --fs-danger-text: #881337;
+  --fs-danger-hover: #ffe4e6;
+
+  --fs-grid-line: rgba(148, 163, 184, 0.14);
+  --fs-grid-plus: rgba(139, 61, 255, 0.34);
+}
+
+:root.dark {
+  color-scheme: dark;
+
+  --fs-canvas: #0b1120;
+  --fs-surface: #131c31;
+  --fs-surface-muted: #1e293b;
+  --fs-surface-subtle: #172136;
+  --fs-line: #26334a;
+  --fs-line-strong: #3b4b66;
+  --fs-line-hover: #5b6e8c;
+  --fs-ink: #f1f5f9;
+  --fs-ink-secondary: #cbd5e1;
+  --fs-ink-muted: #a8b6cc;
+  --fs-ink-subtle: #8fa1bd;
+
+  --fs-brand: #a78bfa;
+  --fs-accent: #a78bfa;
+  --fs-accent-hover: #c4b5fd;
+  --fs-accent-ink: #0f172a;
+  --fs-accent-soft: #251b47;
+  --fs-accent-soft-border: #4c3b82;
+  --fs-accent-text: #c4b5fd;
+
+  --fs-focus: #a78bfa;
+  --fs-focus-ring: rgba(167, 139, 250, 0.3);
+
+  --fs-active-bg: #063226;
+  --fs-active-border: #115e49;
+  --fs-active-text: #6ee7b7;
+  --fs-active-dot: #34d399;
+
+  --fs-strike-bg: #3b121f;
+  --fs-strike-border: #7f1d38;
+  --fs-strike-text: #fda4af;
+  --fs-strike-dot: #fb7185;
+
+  --fs-amalgamated-bg: #0a2a42;
+  --fs-amalgamated-border: #14537d;
+  --fs-amalgamated-text: #7dd3fc;
+  --fs-amalgamated-dot: #38bdf8;
+
+  --fs-warn-bg: #382308;
+  --fs-warn-border: #78490f;
+  --fs-warn-text: #fcd34d;
+  --fs-warn-dot: #fbbf24;
+
+  --fs-match-bg: #251b47;
+  --fs-match-border: #4c3b82;
+  --fs-match-text: #ddd6fe;
+
+  --fs-danger-bg: #3b121f;
+  --fs-danger-border: #7f1d38;
+  --fs-danger-text: #fecdd3;
+  --fs-danger-hover: #4c1728;
+
+  --fs-grid-line: rgba(71, 85, 105, 0.22);
+  --fs-grid-plus: rgba(167, 139, 250, 0.34);
+}
+
+@layer base {
+  html {
+    font-family:
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      'Segoe UI',
+      Roboto,
+      'Helvetica Neue',
+      Arial,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--fs-canvas);
+    color: var(--fs-ink);
+    overflow-x: clip;
+  }
+
+  select option {
+    background-color: var(--fs-surface);
+    color: var(--fs-ink);
+  }
+}
+
+/* Subtle architectural grid with "+" intersections for the search-first hero. */
+.hero-plus-grid {
+  background-image:
+    linear-gradient(to right, var(--fs-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--fs-grid-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  position: relative;
+}
+
+.hero-plus-grid::before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128' viewBox='0 0 128 128'%3E%3Cpath d='M64 59v10M59 64h10' stroke='%238b3dff' stroke-opacity='0.34' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-size: 128px 128px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.25) 85%, transparent);
+}
+
+:root.dark .hero-plus-grid::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128' viewBox='0 0 128 128'%3E%3Cpath d='M64 59v10M59 64h10' stroke='%23a78bfa' stroke-opacity='0.34' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
