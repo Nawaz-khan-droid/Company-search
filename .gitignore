@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS artifacts
+.DS_Store
+Thumbs.db
